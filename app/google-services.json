@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269271660524",
+    "project_id": "pacientcare",
+    "storage_bucket": "pacientcare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269271660524:android:d70ec151925a80a0e7f2c9",
+        "android_client_info": {
+          "package_name": "com.example.sistemademonitoreodepacientesencasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVeU1fAaBdd3ZwTHfuSukEFRw_l8ShuWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
